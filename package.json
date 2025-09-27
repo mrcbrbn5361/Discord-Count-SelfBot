@@ -1,7 +1,7 @@
 {
-  "name": "discord-count-selfbot",
-  "version": "1.2.1",
-  "description": "Simple Discord SelfBot that counts!",
+  "name": "guilded-count-bot",
+  "version": "1.0.0",
+  "description": "Simple Guilded Bot that counts!",
   "main": "index.js",
   "scripts": {
     "test": "node ."
@@ -11,10 +11,10 @@
     "url": "git+https://github.com/NoVa-Gh0ul/Discord-Count-SelfBot.git"
   },
   "keywords": [
-    "discord",
-    "selfbot",
-    "discord-bot",
-    "discord-counting-bot"
+    "guilded",
+    "bot",
+    "guilded-bot",
+    "guilded-counting-bot"
   ],
   "author": "shwp",
   "license": "GNU GENERAL PUBLIC LICENSE",
@@ -23,8 +23,7 @@
   },
   "homepage": "https://github.com/NoVa-Gh0ul/Discord-Count-SelfBot#readme",
   "dependencies": {
-    "axios": "^1.7.2",
     "fs": "^0.0.1-security",
-    "ws": "^8.17.1"
+    "guilded.js": "^0.23.0"
   }
 }

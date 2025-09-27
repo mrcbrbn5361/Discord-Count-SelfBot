@@ -1,46 +1,30 @@
-# Discord-Count-SelfBot
-Very simple Discord SelfBot that counts for you and maintains a status!
+# Guilded-Count-Bot
+A simple Guilded Bot that counts in a channel for you.
 
 # Author
-
-This was created by `shwp` on [Discord](https://discord.com/users/1014174658179899503)
-
-Support his main Xbox-based Discord Bot called Guh by [donating!](https://www.cash.app/$guhissocool)
-
-# DISCLAIMER
-
-This is a Discord SelfBot, which goes **against Discord ToS**. This software is provided to you to be used at your own discretion. 
+This project was originally a Discord SelfBot created by `shwp`. It was adapted for Guilded by an AI assistant.
 
 # Setup
-
-1. Make sure you have `Node.js` installed on your local device (install here: https://nodejs.org/en/download/package-manager)
-
-2. Copy the repository at https://github.com/NoVa-Gh0ul/Discord-Count-SelfBot
-
-3. Open the terminal and run `npm install`
-
-4. Fill in the required values inside `config.json` file:
-    - `token` (authentication for the account to be used)
-    - `channel_id` (channel the bot should count in)
-
-5. Run `node .`
-
-
-![image](https://cdn.discordapp.com/attachments/1254940419637379146/1254943552342065263/Screenshot_2024-06-24_193726.png?ex=667b54c2&is=667a0342&hm=86d9c4de12e0f13f06691a3d6bb3407e070dfcc8033213f2276d6d1eeac6dddc&)
+1.  Make sure you have `Node.js` (v18 or higher recommended) installed on your local device. You can download it [here](https://nodejs.org/en/download/).
+2.  Clone the repository to your local machine.
+3.  Open a terminal in the project's root directory and run `npm install` to install the necessary dependencies.
+4.  Create a Guilded bot and get its token.
+    *   Go to your Guilded server's settings and click on "Bots".
+    *   Click "Create a bot" and give it a name.
+    *   In the bot's settings, go to the "API" tab and click "Generate token" to get your bot's authentication token.
+    *   Invite the bot to your server.
+5.  Find the Channel ID.
+    *   Enable Developer mode in your Guilded settings (User Settings > General > Developer mode).
+    *   Right-click the channel you want the bot to count in and select "Copy ID".
+6.  Fill in the required values inside the `config.json` file:
+    *   `token`: Your Guilded bot's authentication token.
+    *   `channel_id`: The ID of the channel where the bot should count.
+7.  Run the bot by executing `node .` in your terminal.
 
 ## Config Info
+The other values in `config.json` are optional to configure:
 
-The other values (interval_speed, status, device_spoof, counting5250, log_message, reset_on_bot_message) are optional to mess with
-
-- Values for **interval_speed** include: any integer / length of time you want that setInterval supports
-
-- Values for **status** include: `online` `idle` `dnd` `invisible`
-
-- Values for **device_spoof** include: `pc` `phone`
-
-- Values for **counting5250** include: `true` `false` (this sets whether the bot will wait for another user to count or not)
-
-- Values for **log_message** include: any integer 100 or lower (this sets how far back in messages the bot will remember the count)
-
-- Values for **reset_on_bot_message** include: `true` `false` (if set to true, this will reset the count to 1 if the last message in the counting channel was from a bot)
-
+-   `interval_speed`: The time in milliseconds between each count.
+-   `counting5250`: If set to `true`, the bot will wait for another user to count before it counts again.
+-   `log_message`: How many past messages the bot should check to determine the current count (default is 10).
+-   `reset_on_bot_message`: If set to `true`, the count will reset to 1 if the last message was sent by a bot or webhook.
